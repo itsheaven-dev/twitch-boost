@@ -70,7 +70,7 @@ It features a clean design, responsive layout, authentication pages, contact pag
 Clone the repository:
 
 ```bash
-git clone [https://github.com/USERNAME/REPOSITORY.git](https://github.com/dexis-dev/twitch-boost.git)
+git clone [https://github.com/USERNAME/REPOSITORY.git](https://github.com/itsheaven/twitch-boost.git)
 ```
 
 Open:
