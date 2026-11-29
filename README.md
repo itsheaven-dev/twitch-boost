@@ -19,7 +19,7 @@
 
 Site for Streamheading, a Twitch promotion service: landing page, sign in, a control panel for viewers and chat bots, and a contact form.
 
-Site language: Russian.
+Site language: English.
 
 ## Pages
 

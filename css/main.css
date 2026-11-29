@@ -557,7 +557,7 @@ header {
     transition: all 0.3s ease;
 }
 
-/* Увеличим ширину второго элемента */
+/* Increase the width of the second element */
 .bot_list_box:nth-child(2) {
     flex: 2 1 700px;
     max-width: 1000px;

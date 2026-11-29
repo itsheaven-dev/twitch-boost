@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="/css/main.css">
     <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Streamheading - Сервис по накрутке твича</title>
+    <title>Streamheading - Twitch boosting service</title>
 </head>
 <body>
      
@@ -20,17 +20,17 @@
                         <path fill="#fff" d="M208 0L332.1 0c12.7 0 24.9 5.1 33.9 14.1l67.9 67.9c9 9 14.1 21.2 14.1 33.9L448 336c0 26.5-21.5 48-48 48l-192 0c-26.5 0-48-21.5-48-48l0-288c0-26.5 21.5-48 48-48zM48 128l80 0 0 64-64 0 0 256 192 0 0-32 64 0 0 48c0 26.5-21.5 48-48 48L48 512c-26.5 0-48-21.5-48-48L0 176c0-26.5 21.5-48 48-48z"/>
                     </svg>
                     <p>
-                        Ваш токен
+                        Your token
                     </p>
                 </div>
             </div>
             
             <script>
             function copyToken() {
-                const token = "гоша пиздюк";  
+                const token = "your-token-here";  
                 navigator.clipboard.writeText(token)
-                    .then(() => alert("Токен скопирован!"))
-                    .catch(() => alert("Ошибка при копировании"));
+                    .then(() => alert("Token copied!"))
+                    .catch(() => alert("Could not copy the token"));
             }
             </script>
             
@@ -42,7 +42,7 @@
                     0.00 ₽
                     <span>
                         <a href="#">
-                            Пополнить
+                            Top up
                         </a>
                     </span>
                 </p>
@@ -57,12 +57,12 @@
                     <ul class="header_menu">
                         <li>
                             <a class="menu_link" href="#Services">
-                                Главная
+                                Home
                             </a>
                         </li>
                         <li>
                             <a class="menu_link" href="#about">
-                                История заказов
+                                Order history
                             </a>
                         </li>
                     </ul>
@@ -72,14 +72,14 @@
                         <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M18.7031 18.0094C17.6672 16.2094 15.7219 15 13.5 15H10.5C8.27812 15 6.33281 16.2094 5.29688 18.0094C6.94688 19.8469 9.3375 21 12 21C14.6625 21 17.0531 19.8422 18.7031 18.0094ZM0 12C0 8.8174 1.26428 5.76516 3.51472 3.51472C5.76516 1.26428 8.8174 0 12 0C15.1826 0 18.2348 1.26428 20.4853 3.51472C22.7357 5.76516 24 8.8174 24 12C24 15.1826 22.7357 18.2348 20.4853 20.4853C18.2348 22.7357 15.1826 24 12 24C8.8174 24 5.76516 22.7357 3.51472 20.4853C1.26428 18.2348 0 15.1826 0 12ZM12 12.75C12.8951 12.75 13.7535 12.3944 14.3865 11.7615C15.0194 11.1285 15.375 10.2701 15.375 9.375C15.375 8.47989 15.0194 7.62145 14.3865 6.98851C13.7535 6.35558 12.8951 6 12 6C11.1049 6 10.2465 6.35558 9.61351 6.98851C8.98058 7.62145 8.625 8.47989 8.625 9.375C8.625 10.2701 8.98058 11.1285 9.61351 11.7615C10.2465 12.3944 11.1049 12.75 12 12.75Z" fill="white"/>
                         </svg> 
-                        выйти
+                        log out
                     </a>
                 </div>
             </div>
             <div class="services">
                 <div class="services_left">
                     <h1 class="services_left_title">
-                        Приобрести услугу
+                        Buy a service
                     </h1>
                     <button class="services_left_button">
                         Twitch
@@ -87,64 +87,64 @@
                     <div class="services_col"></div>
                     <div class="services_flex">
                         <button class="services_flex_button services_flex_button_active">
-                            Зрители
+                            Viewers
                         </button>
                         <a href="views.html">
                             <button class="services_flex_button">
-                                Просмотры клип
+                                Clip views
                             </button>
                         </a>
                         <a href="chat-bot.html">
                             <button class="services_flex_button">
-                                Чат боты
+                                Chat bots
                             </button>
                         </a>
                     </div>
                     <div class="services_flex_bottom">
                         <div class="services_left_inside">
-                            <p>Канал/ID *</p>
+                            <p>Channel/ID *</p>
                             <input class="services_left_inside_input" type="url" name="" id=""  required>
                         </div>
                         <div class="services_left_inside">
-                            <p>Количество</p>
-                            <input class="services_left_inside_input" type="number" name="" id="" value="1" placeholder="от 1 до 10000" required >
+                            <p>Quantity</p>
+                            <input class="services_left_inside_input" type="number" name="" id="" value="1" placeholder="1 to 10000" required >
                         </div>  
                     </div>
                     <div class="services_flex_bottom">
                         <div class="services_left_inside">
-                            <p>Зрители в списке</p>
+                            <p>Viewers in list</p>
                             <input class="services_left_inside_input" type="number" name="" id="" value="0" required>
                         </div>
                         <div class="services_left_inside">
-                            <p>Интервал</p>
+                            <p>Interval</p>
                             <input  class="services_left_inside_input" type="number" name="" id="" value="0.1"   required >
                         </div>  
                     </div>
                     <div class="services_flex_bottom">
                         <div class="services_left_inside ">
-                            <p>Период</p>
+                            <p>Period</p>
                             <input class="services_input" type="number" name="" id="" value="0" required>
                             <select class="services_input">
-                                <option value="">мин</option>
-                                <option value="">Час</option>
-                                <option value="">День</option>
-                                <option value="">Неделя</option>
-                                <option value="">Месяц</option>
+                                <option value="">min</option>
+                                <option value="">Hour</option>
+                                <option value="">Day</option>
+                                <option value="">Week</option>
+                                <option value="">Month</option>
                             </select>
                         </div>
                         <div class="services_left_inside">
-                            <p>Чат аккаунты</p>
+                            <p>Chat accounts</p>
                             <input class="services_left_inside_input" type="number" name="" id="" value="1" required >
                         </div>  
                     </div>
                     <div class="payment_content">
                         <h1 class="payment_title">
-                            twitch Зрители
+                            twitch Viewers
                         </h1>
                         <div class="payment_line"></div>
                         <div class="payment_flex">
                             <p class="payment_paragraph">
-                                Количество:
+                                Quantity:
                             </p>
                             <p class="payment_number">
                                 0.00 ₽
@@ -152,7 +152,7 @@
                         </div>
                         <div class="payment_flex">
                             <p class="payment_paragraph">
-                                Зрители в списке:
+                                Viewers in list:
                             </p>
                             <p class="payment_number">
                                 0.00 ₽
@@ -160,7 +160,7 @@
                         </div>
                         <div class="payment_flex">
                             <p class="payment_paragraph">
-                                Интервал
+                                Interval
                             </p>
                             <p class="payment_number">
                                 0.00 ₽
@@ -168,7 +168,7 @@
                         </div>
                         <div class="payment_flex">
                             <p class="payment_paragraph">
-                                чат панель:
+                                chat panel:
                             </p>
                             <p class="payment_number">
                                 0.00 ₽
@@ -177,7 +177,7 @@
                         <div class="payment_line"></div>
                         <div class="payment_flex">
                             <h1 class="payment_text">
-                                Итого:
+                                Total:
                             </h1>
                             <h1 class="payment_price">
                                 0.00 ₽
@@ -185,59 +185,59 @@
                         </div>
                         <div class="payment_line"></div>
                         <p class="payment_decription_title">
-                            Примечание:
+                            Note:
                         </p>
                         <ul class="payment_decription">
-                            <li>Отменить заказ после приобретения нельзя.</li>
-                            <li>Запрещается отправлять сообщения без согласия владельца канала, оскорбления, ссылки, и любой текст нарушающий правила платформы. В случае нарушения данного правила, токен пользователя streamrise блокируется без права на разблокировку.</li>
-                            <li>Вам будет доступно 2 смены канала</li>
-                            <li>Вы сможете выбрать гео просмотров в редактировании заказа</li>
-                            <li>Большинство параметров заказа можно изменить после создания</li>
-                            <li>После покупки вам будут доступны функции: Плавающие зрители, ставки за баллы канала, участие в голосованиях.</li>
-                            <li>Чем больше рейдов в заказе, тем меньше цена за штуку. Смена цены по порогам: Рейды (5, 15, 50, 100, 200)</li>
-                            <li>В стоимость включены просмотры в статистику и на вод(запись стрима), в количестве 10шт за каждого зрителя в час, можно выбрать любое количество уникальных</li>
-                            <li>Время пойдет после начала первого стрима, и не остановится.</li>
-                            <li>После покупки вы сможете улучшить заказ на кнопку в строке заказа. Можно увеличить время заказа, количество зрителей и количество рейдов.</li>
+                            <li>An order cannot be canceled after purchase.</li>
+                            <li>Do not send messages without the channel owner's consent, insults, links, or any text that breaks the platform rules. If this rule is broken, the user's streamrise token is blocked permanently, with no option to unblock it.</li>
+                            <li>You can change the channel 2 times</li>
+                            <li>You can choose the geo of views when editing the order</li>
+                            <li>Most order settings can be changed after the order is created</li>
+                            <li>After purchase, these features become available: floating viewers, channel point bets, and voting in polls.</li>
+                            <li>The more raids in an order, the lower the price per raid. Price changes at these thresholds: Raids (5, 15, 50, 100, 200)</li>
+                            <li>The price includes views counted in statistics and on the VOD (stream recording), 10 per viewer per hour; you can choose any number of unique views</li>
+                            <li>The timer starts when the first stream begins and does not stop.</li>
+                            <li>After purchase, you can upgrade the order with the button in the order row. You can increase the order time, the number of viewers, and the number of raids.</li>
                         </ul>
                         <button class="payment_button">
-                            Купить
+                            Buy
                         </button>
                     </div>
                 </div>
                 <div class="services_right">
                     <h1 class="services_right_title">
-                        Купленные услуги
+                        Purchased services
                     </h1>
                     <div class="services_column_flex">
                         <div class="services_column_inside">
-                            <a class="services_column_flex_a_active services_column_flex_a" href="#">Все</a>
-                            <a class="services_column_flex_a" href="#">Зрители</a>
-                            <a class="services_column_flex_a" href="#">Просмотры клип</a>
+                            <a class="services_column_flex_a_active services_column_flex_a" href="#">All</a>
+                            <a class="services_column_flex_a" href="#">Viewers</a>
+                            <a class="services_column_flex_a" href="#">Clip views</a>
                         </div>
                         <div class="services_column_inside">
-                            <input type="search" name="" id="" placeholder="Поиск">
+                            <input type="search" name="" id="" placeholder="Search">
                         </div>
                     </div>
                     <div class="services_line"></div>
                     <div class="list_container">
                         <p>Id</p>
-                        <p>Сервис</p>
-                        <p>Канал</p>
-                        <p>Интервал , сек</p>
-                        <p>Времени осталось</p>
-                        <p>Статус</p>
-                        <p>Зрители </p>
-                        <p>Состояние</p>
+                        <p>Service</p>
+                        <p>Channel</p>
+                        <p>Interval, sec</p>
+                        <p>Time left</p>
+                        <p>Status</p>
+                        <p>Viewers </p>
+                        <p>State</p>
                     </div>
                     <div class="list_orders_container">
                         <p>28374643</p>
-                        <p>Twitch | Зрители</p>
-                        <p>gay</p>
+                        <p>Twitch | Viewers</p>
+                        <p>your_channel</p>
                         <p>5</p>
                         <p>00:00:59</p>
-                        <p>Онлайн</p>
+                        <p>Online</p>
                         <p>0/5/5</p>
-                        <p><span>возобновлено</span></p>
+                        <p><span>resumed</span></p>
                     </div>
                     <div class="services_column_flex">
                         <div></div>
@@ -286,25 +286,25 @@
                         <div class="services_box">
                             <div class="flex_column">
                                 <p>
-                                    Канал
+                                    Channel
                                 </p>
-                                <input class="services_edit_input" type="text" name="" id="" value="gay">
+                                <input class="services_edit_input" type="text" name="" id="" value="your_channel">
                             </div>
                             <div class="flex_column">
                                 <p>
-                                    Интервал
+                                    Interval
                                 </p>
                                 <input class="services_edit_input" type="text" name="" id="" value="5">
                             </div>
                             <div class="flex_column">
                                 <p>
-                                    Примечание
+                                    Note
                                 </p>
                                 <input class="services_edit_input" type="text" name="" id="" value="">
                             </div>
                             <div class="flex_column">
                                 <p>
-                                    Количество
+                                    Quantity
                                 </p>
                                 <input class="services_edit_input" type="text" name="" id="" value="5">
                             </div>
@@ -312,19 +312,19 @@
                         <div class="services_box">
                             <div class="flex_column">
                                 <p>
-                                    Зрители в списке
+                                    Viewers in list
                                 </p>
                                 <input class="services_edit_input" type="text" name="" id="" value="5">
                             </div>
                             <div class="flex_column">
                                 <p>
-                                    Чат аккаунты
+                                    Chat accounts
                                 </p>
                                 <input class="services_edit_input" type="text" name="" id="" value="5">
                             </div>
                             <div class="flex_column">
                                 <p>
-                                    Просмотровв час
+                                    Views per hour
                                 </p>
                                 <input class="services_edit_input" type="text" name="" id="" value="52">
                             </div>
@@ -333,24 +333,24 @@
                             <svg width="15" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                 <path fill="#fff" d="M48 96l0 320c0 8.8 7.2 16 16 16l320 0c8.8 0 16-7.2 16-16l0-245.5c0-4.2-1.7-8.3-4.7-11.3l33.9-33.9c12 12 18.7 28.3 18.7 45.3L448 416c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32l245.5 0c17 0 33.3 6.7 45.3 18.7l74.5 74.5-33.9 33.9L320.8 84.7c-.3-.3-.5-.5-.8-.8L320 184c0 13.3-10.7 24-24 24l-192 0c-13.3 0-24-10.7-24-24L80 80 64 80c-8.8 0-16 7.2-16 16zm80-16l0 80 144 0 0-80L128 80zm32 240a64 64 0 1 1 128 0 64 64 0 1 1 -128 0z"/>
                             </svg>
-                            Сохранить
+                            Save
                         </button>
                     </div>
                     <div class="services_view">
                         <div class="services_box">
-                            <p>Заказ <span>28374643</span></p>
-                            <p>Сервис  <span>Twitch | Зрители</span></p>
-                            <p>Канал <span>gay</span></p>
-                            <p>Онлайн <span>Онлайн</span></p>
-                            <p>Интервал <span>5</span></p>
-                            <p>Времени осталось <span>00:00:59s</span></p>
-                            <p>Зрители <span>0/5/5</span></p>
+                            <p>Order <span>28374643</span></p>
+                            <p>Service  <span>Twitch | Viewers</span></p>
+                            <p>Channel <span>your_channel</span></p>
+                            <p>Online <span>Online</span></p>
+                            <p>Interval <span>5</span></p>
+                            <p>Time left <span>00:00:59s</span></p>
+                            <p>Viewers <span>0/5/5</span></p>
                         </div>
                         <div class="services_box">
-                            <p>Осталось смен канала <span>2</span></p>
-                            <p>Проверять онлайн   <span>Нет</span></p>
-                            <p>Зрители в списке  <span>5шт</span></p>
-                            <p>Просмотров в час <span>50шт</span></p>
+                            <p>Channel changes left <span>2</span></p>
+                            <p>Check online   <span>No</span></p>
+                            <p>Viewers in list  <span>5 pcs</span></p>
+                            <p>Views per hour <span>50 pcs</span></p>
                         </div>
                     </div>
                 </div>
